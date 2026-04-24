@@ -1,0 +1,53 @@
+{
+  "name": "ai-git-msg",
+  "version": "1.0.1",
+  "description": "AI-powered conventional commit message generator. Read diff → Generate → Confirm → Commit.",
+  "type": "module",
+  "bin": {
+    "ai-git-msg": "bin/cli.mjs",
+    "ai-commit": "bin/cli.mjs",
+    "aic": "bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "templates"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "echo \"No tests yet\"",
+    "start": "bun cli.js"
+  },
+  "keywords": [
+    "ai",
+    "commit",
+    "conventional-commits",
+    "git",
+    "cli",
+    "openai",
+    "deepseek",
+    "claude",
+    "devtools"
+  ],
+  "author": "Feng Liu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hyxnj666-creator/ai-git-msg.git"
+  },
+  "homepage": "https://github.com/hyxnj666-creator/ai-git-msg#readme",
+  "peerDependencies": {
+    "https-proxy-agent": ">=6.0.0"
+  },
+  "peerDependenciesMeta": {
+    "https-proxy-agent": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "clipboardy": "^5.3.1",
+    "ora": "^9.4.0"
+  }
+}

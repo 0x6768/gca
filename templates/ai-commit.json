@@ -1,0 +1,10 @@
+{
+  "style": "angular",
+  "language": "zh",
+  "maxDiffLines": 500,
+  "scopeMap": {},
+  "types": ["feat", "fix", "refactor", "docs", "style", "test", "chore", "perf", "ci", "build", "revert"],
+  "emoji": false,
+  "autoConfirm": false,
+  "model": ""
+}
